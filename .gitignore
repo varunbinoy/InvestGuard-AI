@@ -1,0 +1,11 @@
+.env
+.env.*
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+.venv/
+venv/
+test_env/
+cache/
+ai_cache/
+*.zip
